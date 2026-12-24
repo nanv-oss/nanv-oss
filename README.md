@@ -22,23 +22,11 @@ I'm an independent developer who enjoys building software, exploring ideas, expe
 
 I believe good software doesn't have to start perfect. It just has to start.
 
-- ⚡ Building things one commit at a time.
-- 🧪 Experimenting with ideas and technologies.
-- 🛠️ Learning by making things.
-- 🌱 Always improving, never quite finished.
-
-## `what i do`
-
-<div align="center">
-
-| | |
-|:---:|:---|
-| 💻 | **Development** · Turning ideas into working software. |
-| 🧪 | **Experimentation** · Trying things just to see what happens. |
-| 🔧 | **Problem solving** · Finding practical solutions. |
-| 🚀 | **Open source** · Building and sharing projects. |
-
-</div>
+I dabble in:
+- Low-level systems development.
+- Game engine development.
+- Rendering architecture and design.
+- Programming language experimentation.
 
 <div align="center">
   
